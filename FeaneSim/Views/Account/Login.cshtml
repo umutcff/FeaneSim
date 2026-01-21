@@ -1,0 +1,51 @@
+﻿
+<style>
+    .login-front {
+        position: relative;
+        z-index: 9999;
+    }
+</style>
+
+
+﻿
+@model LoginVM
+
+<br />
+<br />
+<br />
+<br />
+<br />
+
+<div class="container login-front">
+    <div class="row">
+
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="mt-2 text-danger"></div>
+
+
+
+
+            <div class="form-group">
+                <label asp-for="Email"></label>
+                <input asp-for="Email" class="form-control" id="EmailInput" placeholder="Enter Email">
+                <span asp-validation-for="Email" class="mt-2 text-danger"></span>
+            </div>
+
+
+
+            <div class="form-group">
+                <label asp-for="Password"></label>
+                <input asp-for="Password" class="form-control" placeholder="Enter Password">
+                <span asp-validation-for="Password" class="mt-2 text-danger"></span>
+            </div>
+
+
+
+            <button type="submit" class=" mt-3 btn btn-primary">Login</button>
+            <a asp-action="Register" asp-controller="Account" class=" mt-3 btn btn-primary">Register</a>
+        </form>
+
+
+
+    </div>
+</div>
